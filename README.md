@@ -1,6 +1,6 @@
 # Wireless Arkenswoop
 
-Arkenswoop is a 34-key split keyboard with low-profile Kailh Choc v1 switches. Each half has three rows of five keys, two thumb keys, and a side-scrolling encoder. This fork uses a reversible PCB with a nice!nano and battery on each half. The halves communicate over Bluetooth.
+This fork of the 34-key Arkenswoop was made specifically for nice!view support. It removes the wired split connection. Each half has a nice!nano and communicates with the other over Bluetooth.
 
 | Front of the v0.9.2 PCB | Back of the same PCB |
 | :---: | :---: |
@@ -13,6 +13,7 @@ Order two copies of the [keyboard PCB Gerbers](pcbs/3x5_2/arkenswoop/gerbers.zip
 | Part | Quantity for both halves |
 | --- | --- |
 | nice!nano controller | 2 |
+| nice!view display and 1×5, 2.54 mm socket | 1 of each per display-equipped half |
 | LiPo battery, 301230 or 301228 | 2 |
 | MSK 12C02 power switch | 2 |
 | Kailh Choc v1 switch and matching keycap | 34 of each |
@@ -21,9 +22,7 @@ Order two copies of the [keyboard PCB Gerbers](pcbs/3x5_2/arkenswoop/gerbers.zip
 | EVQWGD001 side-scrolling encoder | 2 |
 | B3U-1000P(M) reset switch, optional | 2 |
 
-See the [build guide](BUILD_GUIDE.md) for assembly and jumper placement. Each half can take a 128×32 SSD1306 OLED or a nice!view. The screens use different solder bridges on the same footprint. Follow the [display instructions](BUILD_GUIDE.md#display) before fitting the socket.
-
-Use Arkenswoop-compatible wireless firmware and a USB data cable to flash the central and peripheral halves. The [bundled QMK firmware](firmware/qmk) is for earlier wired boards.
+Follow the [build guide](BUILD_GUIDE.md) for assembly. Bridge the [nice!view jumpers](BUILD_GUIDE.md#display) before fitting the display socket.
 
 ## Optional plates and covers
 
@@ -35,4 +34,4 @@ Fabrication files are available for the [switch plate](pcbs/3x5_2/switch-plates/
 
 ## Origins
 
-This wireless fork is based on [SuperFola’s Arkenswoop](https://github.com/SuperFola/arkenswoop), derived from [Swoop](https://github.com/jimmerricks/swoop), [Sweep](https://github.com/davidphilipbarr/Sweep), and [Ferris](https://github.com/pierrechevalier83/ferris). The [v0.6.0 build photos](images/build) show the earlier wired design.
+This wireless fork is based on [SuperFola’s Arkenswoop](https://github.com/SuperFola/arkenswoop), derived from [Swoop](https://github.com/jimmerricks/swoop), [Sweep](https://github.com/davidphilipbarr/Sweep), and [Ferris](https://github.com/pierrechevalier83/ferris).
