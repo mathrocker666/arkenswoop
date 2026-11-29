@@ -90,7 +90,7 @@
 
   (net 0 "")
   (net 1 "raw")
-  (net 2 "Net-(BT1-Pad2)")
+  (net 2 "Net-(BT1--)")
   (net 3 "row0")
   (net 4 "GND")
   (net 5 "VCC")
@@ -264,9 +264,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 3 "row0") (pinfunction "K") (pintype "passive") (tstamp be06a23a-a8b5-4d97-9b64-df72aeb27e33))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 15f63001-d2e7-41c1-84f1-4620d5118160))
+      (net 7 "Net-(D3-A)") (pinfunction "A") (pintype "passive") (tstamp 15f63001-d2e7-41c1-84f1-4620d5118160))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 7 "Net-(D3-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -279,7 +279,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 6b4ce96e-571d-401a-8966-a0813d1f330e))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 7 "Net-(D3-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -1491,17 +1491,17 @@
     (pad "" smd rect (at 3.65 1.1 180) (size 1 0.8) (layers "F.Cu") (tstamp 765e087b-807f-4a33-a20f-402d2dc13f71))
     (pad "" smd rect (at 3.65 1.1) (size 1 0.8) (layers "B.Cu") (tstamp b06d2f58-1c1b-4e2d-a09a-7992d8128620))
     (pad "1" smd rect (at -2.25 -1.75 180) (size 0.7 1.5) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp b753c7f2-d609-4267-b1c1-f0d43393ee75))
+      (net 2 "Net-(BT1--)") (pinfunction "A") (pintype "passive") (tstamp b753c7f2-d609-4267-b1c1-f0d43393ee75))
     (pad "1" smd rect (at 2.25 -1.75) (size 0.7 1.5) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 15eaed22-4923-4b09-9f76-6ae8ae7bee3a))
+      (net 2 "Net-(BT1--)") (pinfunction "A") (pintype "passive") (tstamp 15eaed22-4923-4b09-9f76-6ae8ae7bee3a))
     (pad "2" smd rect (at -0.75 -1.75) (size 0.7 1.5) (layers "B.Cu")
       (net 4 "GND") (pinfunction "B") (pintype "passive") (tstamp 7dbb2af7-cbf8-44ed-92c9-18861e92b023))
     (pad "2" smd rect (at 0.75 -1.75 180) (size 0.7 1.5) (layers "F.Cu")
       (net 4 "GND") (pinfunction "B") (pintype "passive") (tstamp e67f3246-1a75-47f2-a4ef-2b8a5aff098d))
     (pad "3" smd rect (at -2.25 -1.75) (size 0.7 1.5) (layers "B.Cu")
-      (pinfunction "C") (pintype "passive+no_connect") (tstamp 03211088-4800-46db-a4a6-9b4243abe485))
+      (net 36 "unconnected-(PSW1-C-Pad3)") (pinfunction "C") (pintype "passive+no_connect") (tstamp 03211088-4800-46db-a4a6-9b4243abe485))
     (pad "3" smd rect (at 2.25 -1.75 180) (size 0.7 1.5) (layers "F.Cu")
-      (pinfunction "C") (pintype "passive+no_connect") (tstamp a53a862f-691d-4de4-8710-9f59a0b04d94))
+      (net 36 "unconnected-(PSW1-C-Pad3)") (pinfunction "C") (pintype "passive+no_connect") (tstamp a53a862f-691d-4de4-8710-9f59a0b04d94))
     (model "/home/cyril/workshop/git_keyboards/3d_files/SSSS811101.STEP"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
@@ -1726,9 +1726,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 17 "row2") (pinfunction "K") (pintype "passive") (tstamp a0671cf5-6ac7-45d1-a37b-817eddb5f13b))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp b126f880-a81f-439b-8d75-bfc5c573b19c))
+      (net 21 "Net-(D15-A)") (pinfunction "A") (pintype "passive") (tstamp b126f880-a81f-439b-8d75-bfc5c573b19c))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 21 "Net-(D15-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -1741,7 +1741,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 2e84256b-024f-4f62-a92b-333d56314d32))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 21 "Net-(D15-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2003,9 +2003,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 3 "row0") (pinfunction "K") (pintype "passive") (tstamp a3ab60ed-365d-4854-8166-1f51e0740ba9))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp a7080d75-9048-4689-8b2a-d860fa1f011f))
+      (net 8 "Net-(D4-A)") (pinfunction "A") (pintype "passive") (tstamp a7080d75-9048-4689-8b2a-d860fa1f011f))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 8 "Net-(D4-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2018,7 +2018,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 6c391e0e-a316-4063-a406-24c9babfaa52))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 8 "Net-(D4-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2152,9 +2152,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 10 "row1") (pinfunction "K") (pintype "passive") (tstamp 5f6e1dc5-4a47-4944-a471-c742ebfa12cb))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 89130f22-38ca-4c09-9157-789a852fe634))
+      (net 14 "Net-(D8-A)") (pinfunction "A") (pintype "passive") (tstamp 89130f22-38ca-4c09-9157-789a852fe634))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 14 "Net-(D8-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2167,7 +2167,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 4954a76e-bb01-4a60-b310-ae24309e25ca))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 14 "Net-(D8-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2301,9 +2301,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 10 "row1") (pinfunction "K") (pintype "passive") (tstamp 36a89d98-c885-443d-a081-51b1cd1b3659))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 1e7bbb08-0dd6-43ab-9faa-0762ebdbca38))
+      (net 15 "Net-(D9-A)") (pinfunction "A") (pintype "passive") (tstamp 1e7bbb08-0dd6-43ab-9faa-0762ebdbca38))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 15 "Net-(D9-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2316,7 +2316,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 757eb520-25ee-48b2-b845-84b86f646870))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 15 "Net-(D9-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2471,9 +2471,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 3 "row0") (pinfunction "K") (pintype "passive") (tstamp cc0b4940-7afe-43db-abee-c1679c8de158))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 14a68c53-1d7b-4f8e-9fed-d798c311e161))
+      (net 9 "Net-(D5-A)") (pinfunction "A") (pintype "passive") (tstamp 14a68c53-1d7b-4f8e-9fed-d798c311e161))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 9 "Net-(D5-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -2486,7 +2486,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 02436842-e4e7-43b6-9318-c0a9db0e89f0))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 9 "Net-(D5-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4566,7 +4566,7 @@
           (width 0) (fill yes))
       ) (tstamp 395257c4-8d63-4852-a3fa-f87ff29a3420))
     (pad "13" smd custom (at -4.826 13.97 90) (size 1.2 0.5) (layers "F.Cu" "F.Mask")
-      (pinfunction "B6") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 37 "unconnected-(U1-B6-Pad13)") (pinfunction "B6") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4580,7 +4580,7 @@
           (width 0) (fill yes))
       ) (tstamp c991810b-8917-4898-aeac-10bc32c7b2be))
     (pad "13" smd custom (at 4.826 13.97 270) (size 1.2 0.5) (layers "B.Cu" "B.Mask")
-      (pinfunction "B6") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 37 "unconnected-(U1-B6-Pad13)") (pinfunction "B6") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4594,7 +4594,7 @@
           (width 0) (fill yes))
       ) (tstamp c568b4be-aa3c-41dc-b39f-a2a6f72ea99a))
     (pad "14" smd custom (at -4.826 11.43 90) (size 1.2 0.5) (layers "F.Cu" "F.Mask")
-      (pinfunction "B2") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 38 "unconnected-(U1-B2-Pad14)") (pinfunction "B2") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4608,7 +4608,7 @@
           (width 0) (fill yes))
       ) (tstamp 8a236977-10cc-4f9d-80a7-9f272ba171b6))
     (pad "14" smd custom (at 4.826 11.43 270) (size 1.2 0.5) (layers "B.Cu" "B.Mask")
-      (pinfunction "B2") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 38 "unconnected-(U1-B2-Pad14)") (pinfunction "B2") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4622,7 +4622,7 @@
           (width 0) (fill yes))
       ) (tstamp 87571424-b18e-453c-a237-4d4a848985ba))
     (pad "15" smd custom (at -4.826 8.89 90) (size 1.2 0.5) (layers "F.Cu" "F.Mask")
-      (pinfunction "B3") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 39 "unconnected-(U1-B3-Pad15)") (pinfunction "B3") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -4636,7 +4636,7 @@
           (width 0) (fill yes))
       ) (tstamp e7e77850-e11c-47dd-bddf-bb63535ef4df))
     (pad "15" smd custom (at 4.826 8.89 270) (size 1.2 0.5) (layers "B.Cu" "B.Mask")
-      (pinfunction "B3") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
+      (net 39 "unconnected-(U1-B3-Pad15)") (pinfunction "B3") (pintype "bidirectional+no_connect") (zone_connect 0) (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -5898,9 +5898,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 17 "row2") (pinfunction "K") (pintype "passive") (tstamp fd5c6502-aaa6-4165-8a63-7935e31d473e))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 993fad2a-2e14-410e-b1d4-13b7b2648bc3))
+      (net 20 "Net-(D14-A)") (pinfunction "A") (pintype "passive") (tstamp 993fad2a-2e14-410e-b1d4-13b7b2648bc3))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 20 "Net-(D14-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -5913,7 +5913,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 0e16c480-7a8e-4639-ab74-1201b66e09ff))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 20 "Net-(D14-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6410,9 +6410,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 10 "row1") (pinfunction "K") (pintype "passive") (tstamp e3ff1741-4f3f-4252-8d85-e26821322348))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 9db88a20-c02f-4e40-9884-13651a2a4d28))
+      (net 11 "Net-(D7-A)") (pinfunction "A") (pintype "passive") (tstamp 9db88a20-c02f-4e40-9884-13651a2a4d28))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 11 "Net-(D7-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6425,7 +6425,7 @@
           (width 0.1) (fill yes))
       ) (tstamp b1da718a-bf78-4aa9-8c0c-20c59d59d343))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 11 "Net-(D7-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6559,9 +6559,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 17 "row2") (pinfunction "K") (pintype "passive") (tstamp 3b253c53-3472-4b46-8093-d66a65e88c14))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 65cf8cbd-0e4b-43a8-be5a-d529f1f8bcb7))
+      (net 18 "Net-(D12-A)") (pinfunction "A") (pintype "passive") (tstamp 65cf8cbd-0e4b-43a8-be5a-d529f1f8bcb7))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 18 "Net-(D12-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6574,7 +6574,7 @@
           (width 0.1) (fill yes))
       ) (tstamp ae8631d8-b1f3-4459-b833-c4e900a9469d))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 18 "Net-(D12-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6940,9 +6940,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 17 "row2") (pinfunction "K") (pintype "passive") (tstamp 2923c81b-6da2-4a04-a119-7364f3e65209))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 9587211b-e964-4c33-98c1-7b62efd2f1cb))
+      (net 19 "Net-(D13-A)") (pinfunction "A") (pintype "passive") (tstamp 9587211b-e964-4c33-98c1-7b62efd2f1cb))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 19 "Net-(D13-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -6955,7 +6955,7 @@
           (width 0.1) (fill yes))
       ) (tstamp e9883f30-d37e-4452-8b42-a7cbe0014bda))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 19 "Net-(D13-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7093,9 +7093,9 @@
           (width 0.1) (fill yes))
       ) (tstamp a1d096b3-72c6-473c-8842-b1b377cebd3c))
     (pad "2" thru_hole circle (at 1.1 -1.3416 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (net 2 "Net-(BT1-Pad2)") (pinfunction "-") (tstamp 43a2f12a-086d-4df7-8eee-a6ebfda7a0e0))
+      (net 2 "Net-(BT1--)") (pinfunction "-") (tstamp 43a2f12a-086d-4df7-8eee-a6ebfda7a0e0))
     (pad "2" smd custom (at 1.1 0 90) (size 1.5 2.1) (layers "F.Cu")
-      (net 2 "Net-(BT1-Pad2)") (pinfunction "-") (thermal_bridge_angle 45)
+      (net 2 "Net-(BT1--)") (pinfunction "-") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7108,7 +7108,7 @@
           (width 0.1) (fill yes))
       ) (tstamp bd7a9c30-b150-433c-b919-4c4b709d6b11))
     (pad "2" smd custom (at 1.1 0 270) (size 1.5 2.1) (layers "B.Cu")
-      (net 2 "Net-(BT1-Pad2)") (pinfunction "-") (thermal_bridge_angle 45)
+      (net 2 "Net-(BT1--)") (pinfunction "-") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7255,9 +7255,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 3 "row0") (pinfunction "K") (pintype "passive") (tstamp be6d4539-78e1-4f4b-8674-d2ef81a660ac))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 3630c636-3229-425c-9baf-323dedc18cf9))
+      (net 6 "Net-(D2-A)") (pinfunction "A") (pintype "passive") (tstamp 3630c636-3229-425c-9baf-323dedc18cf9))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 6 "Net-(D2-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7270,7 +7270,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 2ac391ac-7d21-46d5-aac0-e4baff92040b))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 6 "Net-(D2-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7404,9 +7404,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 150) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 23 "row3") (pinfunction "K") (pintype "passive") (tstamp aab303c8-cc50-4f5a-a1eb-3487356f6da9))
     (pad "2" thru_hole circle (at 0.6746 0.0004 330) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 2b472cc0-eda7-4116-9ca8-a2c89284eb7b))
+      (net 24 "Net-(D17-A)") (pinfunction "A") (pintype "passive") (tstamp 2b472cc0-eda7-4116-9ca8-a2c89284eb7b))
     (pad "2" smd custom (at 1.775 0 240) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 24 "Net-(D17-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7419,7 +7419,7 @@
           (width 0.1) (fill yes))
       ) (tstamp bfc0e5d4-7c41-462c-ab54-4331d356284c))
     (pad "2" smd custom (at 1.775 0 240) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 24 "Net-(D17-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7553,9 +7553,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 75) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 23 "row3") (pinfunction "K") (pintype "passive") (tstamp 8d11aa64-858f-4efa-a724-6b0f2d6bbb04))
     (pad "2" thru_hole circle (at 0.6746 0.0004 255) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp eb9874e9-1813-4466-918a-7023fe52ce6b))
+      (net 22 "Net-(D16-A)") (pinfunction "A") (pintype "passive") (tstamp eb9874e9-1813-4466-918a-7023fe52ce6b))
     (pad "2" smd custom (at 1.775 0 165) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 22 "Net-(D16-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7568,7 +7568,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 69527bca-19f6-4602-98d1-b71795ab4aed))
     (pad "2" smd custom (at 1.775 0 165) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 22 "Net-(D16-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7809,9 +7809,9 @@
     (pad "1" thru_hole circle (at -0.6746 0 90) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
       (net 10 "row1") (pinfunction "K") (pintype "passive") (tstamp ee5c6e87-c812-4048-8f8c-dbf2a1da2b9e))
     (pad "2" thru_hole circle (at 0.6746 0.0004 270) (size 0.4572 0.4572) (drill 0.3048) (layers "*.Cu")
-      (pinfunction "A") (pintype "passive") (tstamp 63d71ba0-d4fb-4750-ba8a-cbd245c05a8f))
+      (net 16 "Net-(D10-A)") (pinfunction "A") (pintype "passive") (tstamp 63d71ba0-d4fb-4750-ba8a-cbd245c05a8f))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "F.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 16 "Net-(D10-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
@@ -7824,7 +7824,7 @@
           (width 0.1) (fill yes))
       ) (tstamp 8c13f3c3-58f9-4309-b4c6-4246fdbea654))
     (pad "2" smd custom (at 1.775 0 180) (size 1.3 0.95) (layers "B.Cu")
-      (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
+      (net 16 "Net-(D10-A)") (pinfunction "A") (pintype "passive") (thermal_bridge_angle 45)
       (options (clearance outline) (anchor rect))
       (primitives
         (gr_poly
